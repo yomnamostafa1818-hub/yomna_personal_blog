@@ -35,7 +35,7 @@ else:
 images_dir = Path(__file__).parent / "images"
 pictures_dir = Path(__file__).parent / "pictures"
 
-st.sidebar.image(str(images_dir / "hero.svg"), use_container_width=True)
+st.sidebar.image(str( "hero.svg"), use_container_width=True)
 st.sidebar.title("Yomna Mustafa")
 st.sidebar.caption("Data Scientist • ML Enthusiast • AI Blogger")
 st.sidebar.markdown("---")
@@ -64,49 +64,49 @@ articles = [
         "tag": "Beginner",
         "summary": "A beginner-friendly introduction to data cleaning, visualization, and analysis.",
         "page": "pages/02_data_science_essentials.py",
-        "image": str(pictures_dir / "decisions model.png"),
+        "image": str("decisions model.png"),
     },
     {
         "title": "Machine Learning Basics",
         "tag": "ML",
         "summary": "Understand the main building blocks of supervised learning and model evaluation.",
         "page": "pages/03_machine_learning_basics.py",
-        "image": str(pictures_dir / "machine learning.jpg"),
+        "image": str("machine learning.jpg"),
     },
     {
         "title": "Deep Learning with Python",
         "tag": "Deep Learning",
         "summary": "Explore the foundations of neural networks and modern deep learning.",
         "page": "pages/04_deep_learning.py",
-        "image": str(pictures_dir / "computer-programming.jpg"),
+        "image": str("computer-programming.jpg"),
     },
     {
         "title": "AI Ethics and Responsible Models",
         "tag": "Ethics",
         "summary": "Learn why responsible AI design matters for real-world applications.",
         "page": "pages/05_ai_ethics.py",
-        "image": str(pictures_dir / "figma.jpg"),
+        "image": str("figma.jpg"),
     },
     {
         "title": "Natural Language Processing",
         "tag": "NLP",
         "summary": "Discover how text data is transformed into insights with modern NLP techniques.",
         "page": "pages/06_nlp.py",
-        "image": str(pictures_dir / "develping.bmp"),
+        "image": str("develping.bmp"),
     },
     {
         "title": "Computer Vision Projects",
         "tag": "CV",
         "summary": "Explore image classification, object detection, and visual AI projects.",
         "page": "pages/07_computer_vision.py",
-        "image": str(pictures_dir / "image classification.png"),
+        "image": str("image classification.png"),
     },
     {
         "title": "Model Deployment",
         "tag": "Deployment",
         "summary": "See how machine learning models are wrapped into apps and deployed for users.",
         "page": "pages/08_model_deployment.py",
-        "image": str(pictures_dir / "develping.bmp"),
+        "image": str("develping.bmp"),
     },
 ]
 
@@ -124,9 +124,9 @@ for article in articles:
 st.markdown("---")
 st.header("Photo Gallery")
 gallery_images = [
-    str(pictures_dir / "decisions model.png"),
-    str(pictures_dir / "machine learning.jpg"),
-    str(pictures_dir / "computer-programming.jpg"),
+    str( "decisions model.png"),
+    str( "machine learning.jpg"),
+    str("computer-programming.jpg"),
 ]
 cols = st.columns(3)
 for col, image in zip(cols, gallery_images):
