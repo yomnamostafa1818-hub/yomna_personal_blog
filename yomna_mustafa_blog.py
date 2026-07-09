@@ -32,10 +32,9 @@ else:
         unsafe_allow_html=True,
     )
 
-images_dir = Path(__file__).parent / "images"
-pictures_dir = Path(__file__).parent / "pictures"
+app_dir = Path(__file__).parent
 
-st.sidebar.image(str( "hero.svg"), use_container_width=True)
+# st.sidebar.image(str(app_dir / "hero.svg"), use_container_width=True)  # hero.svg not found
 st.sidebar.title("Yomna Mustafa")
 st.sidebar.caption("Data Scientist • ML Enthusiast • AI Blogger")
 st.sidebar.markdown("---")
@@ -64,49 +63,49 @@ articles = [
         "tag": "Beginner",
         "summary": "A beginner-friendly introduction to data cleaning, visualization, and analysis.",
         "page": "pages/02_data_science_essentials.py",
-        "image": str("decisions model.png"),
+        "image": str(app_dir / "decisions model.png"),
     },
     {
         "title": "Machine Learning Basics",
         "tag": "ML",
         "summary": "Understand the main building blocks of supervised learning and model evaluation.",
         "page": "pages/03_machine_learning_basics.py",
-        "image": str("machine learning.jpg"),
+        "image": str(app_dir / "machine learning.jpg"),
     },
     {
         "title": "Deep Learning with Python",
         "tag": "Deep Learning",
         "summary": "Explore the foundations of neural networks and modern deep learning.",
         "page": "pages/04_deep_learning.py",
-        "image": str("computer-programming.jpg"),
+        "image": str(app_dir / "computer-programming.jpg"),
     },
     {
         "title": "AI Ethics and Responsible Models",
         "tag": "Ethics",
         "summary": "Learn why responsible AI design matters for real-world applications.",
         "page": "pages/05_ai_ethics.py",
-        "image": str("figma.jpg"),
+        "image": str(app_dir / "figma.jpg"),
     },
     {
         "title": "Natural Language Processing",
         "tag": "NLP",
         "summary": "Discover how text data is transformed into insights with modern NLP techniques.",
         "page": "pages/06_nlp.py",
-        "image": str("develping.bmp"),
+        "image": str(app_dir / "develping.bmp"),
     },
     {
         "title": "Computer Vision Projects",
         "tag": "CV",
         "summary": "Explore image classification, object detection, and visual AI projects.",
         "page": "pages/07_computer_vision.py",
-        "image": str("image classification.png"),
+        "image": str(app_dir / "image classification.png"),
     },
     {
         "title": "Model Deployment",
         "tag": "Deployment",
         "summary": "See how machine learning models are wrapped into apps and deployed for users.",
         "page": "pages/08_model_deployment.py",
-        "image": str("develping.bmp"),
+        "image": str(app_dir / "develping.bmp"),
     },
 ]
 
@@ -114,7 +113,7 @@ for article in articles:
     with st.expander(article["title"], expanded=False):
         col_left, col_right = st.columns([1, 2])
         with col_left:
-            st.image(article["image"], use_container_width=True)
+            st.image(article["image"], width='stretch')
         with col_right:
             st.caption(article["tag"])
             st.write(article["summary"])
@@ -124,12 +123,12 @@ for article in articles:
 st.markdown("---")
 st.header("Photo Gallery")
 gallery_images = [
-    str( "decisions model.png"),
-    str( "machine learning.jpg"),
-    str("computer-programming.jpg"),
+    str(app_dir / "decisions model.png"),
+    str(app_dir / "machine learning.jpg"),
+    str(app_dir / "computer-programming.jpg"),
 ]
 cols = st.columns(3)
 for col, image in zip(cols, gallery_images):
     with col:
-        st.image(image, use_container_width=True)
+        st.image(image, width='stretch')
 
